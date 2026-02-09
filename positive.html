@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="number" id="numb" placeholder="Enter a number">
+        <button type="button" onclick="checkno()">Check Number</button>
+
+        <script>
+            function checkno(){
+                let numb=Number(document.getElementById("numb").value);
+                if(numb>0){ 
+                alert("Positive");
+                }
+                else if(numb<0){
+                alert("Negative");
+                }
+                else{
+                    alert("Zero");
+                }
+                }
+            
+        </script>
+    </body>
+</html>

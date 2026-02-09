@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="number" id="no" placeholder="Enter a number"><br>
+    <button type="button" onclick="checkno()">Check Number</button>
+
+    <script>
+       
+        function checkno(){
+            let no=Number(document.getElementById("no").value);
+            if(no%2==0) {
+                alert("Even number");
+            }else{
+                alert("Odd number");
+            }
+            
+        }
+    </script>
+</body>
+</html>

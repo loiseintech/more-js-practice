@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="number" id="numb" name="numb">
+        <input type="number" id="no" name="no"><br>
+        <button type="button" onclick="add()">Add</button><br>
+        <button type="button" onclick="subtract()">Subtract</button><br>
+        <button type="button" onclick="multiply()">Multiply</button><br>
+        <button type="button" onclick="changecolor()"> Change Background</button>
+            <script>
+            function add() { 
+                let a=Number(document.getElementById("numb").value);
+                let b=Number(document.getElementById("no").value);
+                let c=a+b;
+                alert("Sum =" +c);
+            }
+            function subtract(){
+                let a=Number(document.getElementById("numb").value);
+                let b=Number(document.getElementById("no").value);
+                let c=a-b;
+                alert("Subtraction =" +c)
+            }
+            function multiply(){
+                let a=Number(document.getElementById("numb").value);
+                let b=Number(document.getElementById("no").value);
+                let c=a*b;
+                alert("multiple =" +c)
+            }
+            function changecolor(){
+                document.body.style.backgroundColor="blue"
+            }
+            </script>
+
+    </body>
+</html>

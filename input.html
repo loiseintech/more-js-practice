@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <body>
+      
+        <label for="name">Name:</label><br> 
+        <input type="text" id="name" placeholder="Enter your name"><br>
+        <button type="button" onclick="submit()">Submit</button>
+      
+        <p id="fill"></p>
+        <script>
+            function submit(){
+               // event.preventDefault(); //prevents page refresh
+                let name=document.getElementById("name").value;
+                let fill=document.getElementById("fill").value;
+
+                if(name ==="")//empty
+                {
+                    alert("Error:Cannot be empty");
+                    alert.style.color="red";
+                }else{
+                    alert("Successfully submitted");
+                    alert.style.color="green";
+                }
+                
+            }
+        </script>
+    </body>
+</html>

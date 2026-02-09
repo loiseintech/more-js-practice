@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JavaScript Variables</h1>
+        <!--This paragraph will display your output-->
+        <p id="Loise"></p>
+        <script>
+            //Declare and assign values to variables
+            let x=4;  //Number value
+            let y=7;  //Number value
+            let name="Loise";  //String value(text must be in quotes)
+            let age=20;   //Age as a number
+            //Add x and y and store the result in a variable 'a'
+            let a=(x+y);
+            //Display the result inside the HTML element with id="Loise"
+            document.getElementById("Loise").InnerHTML=
+            "Name:"+name +"<br>"+
+            "Age:"+age +"<br><br>"+
+            "x="+x + "<br>"+
+            "y="+y+"<br>"+
+            "a(x+y)="+a+"<br><br>"+
+            "Total(x+y+a)=" +(x+y+a);
+            //Print output to the browser console (for developers)
+            console.log("Name:",name);
+            console.log("Age:",age);
+            console.log("Total:",x+y+a);
+        </script>
+
+    </body>     
+</html>

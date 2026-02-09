@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="number" id="marks" placeholder="Enter your marks">
+        <button type="button" onclick="submit()">Submit</button>
+
+        <script>
+            function submit(){
+                event.preventDefault();
+            let marks=Number(document.getElementById("marks").value);
+            if(marks ==""){
+                alert("Error:Cannot be empty");
+            }
+            if(marks >=50){
+                alert("Pass");
+            }else{
+                alert("Fail")
+            }
+
+            }
+        </script>
+    </body>
+</html>
